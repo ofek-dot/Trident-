@@ -56,7 +56,15 @@ export default function App() {
     <div className="app">
       <header className="topbar">
         <div className="brand">
-          <img src="/trident.svg" alt="" width={28} height={28} />
+          <svg className="brand__mark" viewBox="0 0 32 32" width={28} height={28} aria-hidden="true">
+            <rect width="32" height="32" rx="7" fill="var(--brand)" />
+            <g fill="none" stroke="#fff" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M16 26V10" />
+              <path d="M8 13V8l3 4M24 13V8l-3 4" />
+              <path d="M16 10l-4-3M16 10l4-3" />
+              <path d="M13 26h6" />
+            </g>
+          </svg>
           <span className="brand__name">Trident</span>
         </div>
         <span className="brand__tag">Today’s one thing</span>
