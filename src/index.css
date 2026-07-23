@@ -1,0 +1,82 @@
+/* ============================================================
+   Trident — design system
+   One source of truth for color, type, spacing, motion.
+   Change these tokens to re-skin the whole app.
+   ============================================================ */
+:root {
+  /* Brand */
+  --brand: #4f46e5;
+  --brand-strong: #4338ca;
+  --brand-soft: #eef2ff;
+
+  /* Surfaces & text (light) */
+  --bg: #f7f8fc;
+  --surface: #ffffff;
+  --surface-2: #f1f3f9;
+  --border: #e6e8f0;
+  --text: #0b1120;
+  --text-muted: #5b6474;
+  --text-faint: #98a1b3;
+
+  /* Feedback */
+  --success: #16a34a;
+  --danger: #dc2626;
+
+  /* Type */
+  --font: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  /* Shape & depth */
+  --radius: 14px;
+  --radius-sm: 10px;
+  --radius-lg: 22px;
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06);
+  --shadow-md: 0 8px 24px rgba(16, 24, 40, 0.08);
+  --shadow-lg: 0 24px 60px rgba(16, 24, 40, 0.14);
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --brand: #6366f1;
+    --brand-strong: #818cf8;
+    --brand-soft: #1e213a;
+    --bg: #0b1120;
+    --surface: #121a2c;
+    --surface-2: #0f1626;
+    --border: #24304a;
+    --text: #eef1f7;
+    --text-muted: #9aa6bd;
+    --text-faint: #6b7794;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+    --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.6);
+  }
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root { height: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  line-height: 1.5;
+}
+
+button { font-family: inherit; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+
+/* Focus states — always visible for keyboard users */
+:where(button, input, a):focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
